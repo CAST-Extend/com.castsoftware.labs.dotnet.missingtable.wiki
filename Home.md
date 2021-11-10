@@ -136,15 +136,12 @@ Report consists of following columns:
 ## List of links between custom objects
 | link type| Caller type     | Callee type     | Detection pattern (as of v1.1.0)    | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-|useSelectLink  |DOTNET Method|	Missing Table|	
-|useInsertLink  |DOTNET Method|	Missing Table|	
-|useUpdateLink  |DOTNET Method|	Missing Table|	
-|useDeleteLink  |DOTNET Method|	Missing Table|	
-|callLink	|DOTNET Method|	Missing Table|		
-|useLink        |DOTNET Method|	Missing Table|	
-
-
-
+|useSelectLink  |C# Method|	Missing Table|	
+|useInsertLink  |C# Method|	Missing Table|	
+|useUpdateLink  |C# Method|	Missing Table|	
+|useDeleteLink  |C# Method|	Missing Table|	
+|callLink	|C# Method|	Missing Table|		
+|useLink        |C# Method|	Missing Table|	
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
