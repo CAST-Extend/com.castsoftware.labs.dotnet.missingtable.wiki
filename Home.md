@@ -216,3 +216,9 @@ System.Data.SqlClient.SqlDataAdapter.set_InsertCommand(System.Data.SqlClient.Sql
 System.Data.SqlClient.SqlDataAdapter.set_UpdateCommand(System.Data.Common.DbCommand)
 System.Data.SqlClient.SqlDataAdapter.set_UpdateCommand(System.Data.IDbCommand)
 System.Data.SqlClient.SqlDataAdapter.set_UpdateCommand(System.Data.SqlClient.SqlCommand)
+
+<a name="rn"></a>
+# Release Notes
+
+## Version 1.0.0 Release Notes
+* Initial version created by Cast Labs Community.
