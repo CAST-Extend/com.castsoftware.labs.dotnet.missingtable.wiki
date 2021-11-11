@@ -111,6 +111,22 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 ## What results can you expect?
 Missing Table/View/Procedure Objects are created in KB.
 
+End application run:
+![ENDAPP](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dotnet.missingtable/main/Report.JPG)
+
+A report is created in CAST LISA folder with name "Missing_Tables_DOTNET%Y%m%d_%H%M%S.csv".
+
+![SampleReport](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.dotnet.missingtable/main/Report_Content.JPG)
+
+This will have list of CS files and the referred Tables for which DDL is not delivered.
+
+After analysis, "Missing_Tables_DOTNET%Y%m%d_%H%M%S.csv" file will available in execute tab in CMS.
+
+Report consists of following columns:
+1. .NET Source file Name
+2. Table Name
+3. Operation(SELECT/DELETE/UPDATE/INSERT)
+
 ## List of custom objects
 | ID          | Custom object type    | 
 | ------------|----------------------|
@@ -205,3 +221,6 @@ System.Data.SqlClient.SqlDataAdapter.set_UpdateCommand(System.Data.SqlClient.Sql
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast Labs Community.
+
+## Version 1.0.1 Release Notes
+* Missing Tables report is published and available in CMS/.NET.
